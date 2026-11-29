@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "collected_at": "2026-11-29T23:55:49+08:00",
+  "collected_at": "2026-11-30T07:51:48+08:00",
   "errors": [
     "深交所份额获取失败: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   ],
