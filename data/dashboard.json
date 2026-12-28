@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "collected_at": "2026-12-28T15:35:10+08:00",
+  "collected_at": "2026-12-29T03:00:01+08:00",
   "errors": [
     "行情获取失败: 502 Server Error: Bad Gateway for url: https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&wbp2u=%7C0%7C0%7C0%",
     "深交所份额获取失败: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
@@ -11,10 +11,10 @@
       "name": "华泰柏瑞沪深300ETF",
       "category": "沪深300",
       "price": null,
-      "shares_100m": 6814668.77,
-      "shares_change_100m": 34380.0,
+      "shares_100m": 6838608.77,
+      "shares_change_100m": 23940.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -135,6 +135,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 6814668.77
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 6838608.77
         }
       ]
     },
@@ -143,10 +147,10 @@
       "name": "易方达沪深300ETF",
       "category": "沪深300",
       "price": null,
-      "shares_100m": 3746584.4,
-      "shares_change_100m": 180.0,
+      "shares_100m": 3784654.4,
+      "shares_change_100m": 38070.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -267,6 +271,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 3746584.4
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 3784654.4
         }
       ]
     },
@@ -275,10 +283,10 @@
       "name": "华夏沪深300ETF",
       "category": "沪深300",
       "price": null,
-      "shares_100m": 2522274.98,
-      "shares_change_100m": 182790.0,
+      "shares_100m": 2519844.98,
+      "shares_change_100m": -2430.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -399,6 +407,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 2522274.98
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 2519844.98
         }
       ]
     },
@@ -499,10 +511,10 @@
       "name": "华夏上证50ETF",
       "category": "上证50",
       "price": null,
-      "shares_100m": 2677566.68,
-      "shares_change_100m": -5670.0,
+      "shares_100m": 2697906.68,
+      "shares_change_100m": 20340.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -623,6 +635,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 2677566.68
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 2697906.68
         }
       ]
     },
@@ -631,10 +647,10 @@
       "name": "易方达上证50ETF",
       "category": "上证50",
       "price": null,
-      "shares_100m": 89780.68,
-      "shares_change_100m": -3150.0,
+      "shares_100m": 91490.68,
+      "shares_change_100m": 1710.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -755,6 +771,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 89780.68
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 91490.68
         }
       ]
     },
@@ -763,10 +783,10 @@
       "name": "南方中证500ETF",
       "category": "中证500",
       "price": null,
-      "shares_100m": 1432296.86,
-      "shares_change_100m": -6720.0,
+      "shares_100m": 1434656.86,
+      "shares_change_100m": 2360.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -887,6 +907,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 1432296.86
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 1434656.86
         }
       ]
     },
@@ -895,10 +919,10 @@
       "name": "华夏中证500ETF",
       "category": "中证500",
       "price": null,
-      "shares_100m": 394000.88,
-      "shares_change_100m": -1120.0,
+      "shares_100m": 392800.88,
+      "shares_change_100m": -1200.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -1019,6 +1043,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 394000.88
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 392800.88
         }
       ]
     },
@@ -1119,10 +1147,10 @@
       "name": "南方中证1000ETF",
       "category": "中证1000",
       "price": null,
-      "shares_100m": 3110321.76,
-      "shares_change_100m": -12400.0,
+      "shares_100m": 3116721.76,
+      "shares_change_100m": 6400.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -1243,6 +1271,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 3110321.76
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 3116721.76
         }
       ]
     },
@@ -1343,10 +1375,10 @@
       "name": "华夏科创50ETF",
       "category": "科创50",
       "price": null,
-      "shares_100m": 10697666.82,
-      "shares_change_100m": -3600.0,
+      "shares_100m": 10780466.82,
+      "shares_change_100m": 82800.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -1467,6 +1499,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 10697666.82
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 10780466.82
         }
       ]
     },
@@ -1475,10 +1511,10 @@
       "name": "易方达科创50ETF",
       "category": "科创50",
       "price": null,
-      "shares_100m": 8518662.81,
-      "shares_change_100m": 16500.0,
+      "shares_100m": 8566362.81,
+      "shares_change_100m": 47700.0,
       "flow_est_100m": null,
-      "share_date": "2026-12-25",
+      "share_date": "2026-12-28",
       "history": [
         {
           "date": "2026-11-16",
@@ -1599,6 +1635,10 @@
         {
           "date": "2026-12-25",
           "shares_100m": 8518662.81
+        },
+        {
+          "date": "2026-12-28",
+          "shares_100m": 8566362.81
         }
       ]
     },
